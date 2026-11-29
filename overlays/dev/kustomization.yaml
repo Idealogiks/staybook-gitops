@@ -9,4 +9,4 @@ resources:
 images:
 - name: staybook-front
   newName: ghcr.io/idealogiks/staybook-front
-  newTag: sha-db4d4ba
+  newTag: sha-5d8d2c0
