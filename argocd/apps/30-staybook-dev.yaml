@@ -1,4 +1,4 @@
-# StayBook dev : overlays/dev, namespace staybook-dev. La CI met � jour overlays/dev automatiquement.
+# StayBook dev : overlays/dev, namespace staybook-dev. La CI met à jour overlays/dev automatiquement.
 apiVersion: argoproj.io/v1alpha1
 kind: Application
 metadata:
@@ -9,12 +9,12 @@ metadata:
 spec:
   project: staybook-dev
   source:
-    repoURL: https://github.com/Idealogiks/staybook-gitops.git
+    repoURL: https://github.com/Idealogiks/staybook-gitops.git   # À COMPLÉTER
     targetRevision: HEAD
     path: overlays/dev
   destination:
     server: https://kubernetes.default.svc
-    namespace: staybook-prod
+    namespace: staybook-dev
   syncPolicy:
     automated:
       prune: true
