@@ -6,8 +6,9 @@ resources:
   - ../../base/staybook
   - sealed-secrets.yaml
 images:
-  - name: staybook-front
-    newTag: v1
+- name: staybook-front
+  newName: ghcr.io/idealogiks/staybook-front
+  newTag: sha-5d8d2c0
 patches:
   - path: front-nodeport.yaml
     target:
